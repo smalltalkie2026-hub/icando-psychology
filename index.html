@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>icando Psychology | Help Center & Privacy</title>
+  <meta name="description" content="Official icando Psychology Support. Get help, read FAQs, and review our Privacy Policy for the practical psychology skills app." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop stop-color='%236ae2b2'/><stop offset='1' stop-color='%2373c1ff'/></linearGradient></defs><rect width='100' height='100' rx='18' fill='url(%23g)'/></svg>">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:title" content="icando Psychology | Help & Privacy" />
+  <meta property="og:description" content="FAQs, troubleshooting, and privacy details for icando Psychology — the practical psychology skills app." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://<your-username>.github.io/icando-psychology/" />
+  <meta property="og:image" content="https://<your-username>.github.io/icando-psychology/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Tailwind (shadcn-style aesthetic via Tailwind CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        container: { center: true, padding: '1rem' },
+        extend: {
+          colors: {
+            brand: { DEFAULT: '#29c6a3', fg: '#06271f' }
+          },
+          boxShadow: { soft: '0 10px 30px rgba(2,10,24,.08)' },
+          borderRadius: { xl: '1rem', '2xl': '1.25rem' }
+        }
+      }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style> html {font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";} </style>
+
+  <!-- Structured data: Organization & FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "icando Psychology",
+    "url": "https://<your-username>.github.io/icando-psychology/",
+    "email": "support@icando.app"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {"@type": "Question","name": "What is icando Psychology?","acceptedAnswer": {"@type": "Answer","text": "icando Psychology helps you learn and apply practical psychology skills through short lessons, quick key points, and real‑life toolkits."}},
+      {"@type": "Question","name": "Is icando Psychology free?","acceptedAnswer": {"@type": "Answer","text": "You can start for free. A paid plan unlocks more lessons, toolkits, and advanced review features."}},
+      {"@type": "Question","name": "Does this replace therapy?","acceptedAnswer": {"@type": "Answer","text": "No. The app provides educational content for wellness and skill‑building. It is not a medical device and does not replace professional diagnosis, treatment, or therapy."}},
+      {"@type": "Question","name": "How do I get help?","acceptedAnswer": {"@type": "Answer","text": "Email support@icando.app with your device model, iOS version, app version, and a description of the issue."}}
+    ]
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900 dark:bg-neutral-950 dark:text-neutral-100">
+  <!-- Top bar -->
+  <header class="sticky top-0 z-50 bg-white/80 backdrop-blur border-b border-black/5 dark:bg-neutral-950/70 dark:border-white/10">
+    <div class="container max-w-6xl flex items-center justify-between h-16">
+      <a href="#" class="flex items-center gap-3 font-bold tracking-tight">
+        <span class="inline-block w-7 h-7 rounded-lg bg-gradient-to-br from-emerald-300 to-sky-400"></span>
+        <span>icando <span class="font-normal text-gray-500 dark:text-neutral-400">Psychology · Support</span></span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-medium text-gray-600 dark:text-neutral-300">
+        <a href="#features" class="hover:text-gray-900 dark:hover:text-white">Features</a>
+        <a href="#faq" class="hover:text-gray-900 dark:hover:text-white">FAQs</a>
+        <a href="#privacy" class="hover:text-gray-900 dark:hover:text-white">Privacy</a>
+        <a href="#contact" class="hover:text-gray-900 dark:hover:text-white">Contact</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <button id="themeToggle" class="rounded-full border border-black/10 dark:border-white/10 px-3 py-1.5 text-xs font-semibold hover:bg-black/5 dark:hover:bg-white/10">Toggle theme</button>
+        <a href="#faq" class="hidden sm:inline-flex items-center rounded-full bg-brand px-4 py-2 text-sm font-bold text-brand-fg shadow-soft hover:opacity-95">Read FAQs</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-b from-sky-50 to-white dark:from-neutral-900 dark:to-neutral-950"></div>
+      <div class="container max-w-6xl py-16 sm:py-20 text-center">
+        <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight">Welcome to <span class="bg-gradient-to-br from-emerald-400 to-sky-400 bg-clip-text text-transparent">icando Psychology</span> Support</h1>
+        <p class="mt-4 text-lg text-gray-600 dark:text-neutral-300 max-w-2xl mx-auto">Help resources for the practical psychology skills app: courses, lessons, key points, toolkits, troubleshooting, and privacy.</p>
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <a href="mailto:support@icando.app?subject=Support%20Request%20-%20icando%20Psychology" class="inline-flex items-center rounded-full bg-brand px-5 py-3 text-sm font-bold text-brand-fg shadow-soft hover:opacity-95">Contact support</a>
+          <a href="#privacy" class="inline-flex items-center rounded-full border border-black/10 dark:border-white/10 px-5 py-3 text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Privacy policy</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feature cards -->
+    <section id="features" class="container max-w-6xl py-16">
+      <h2 class="text-2xl sm:text-3xl font-bold text-center">What you can do with icando Psychology</h2>
+      <p class="mt-2 text-center text-gray-600 dark:text-neutral-300">Built to help you learn, remember, and apply psychology — at your own pace.</p>
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Card template -->
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-emerald-100/80 dark:bg-emerald-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-emerald-600 dark:text-emerald-300"><path d="M3 5.25A2.25 2.25 0 015.25 3h6a2.25 2.25 0 012.25 2.25v13.5A2.25 2.25 0 0111.25 21h-6A2.25 2.25 0 013 18.75V5.25zM13.5 4.5h5.25A2.25 2.25 0 0121 6.75v11.25A3 3 0 0118 21h-4.5V4.5z"/></svg></div>
+          <h3 class="font-semibold">Courses & Lessons</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">Structured topics like CBT basics, habits, and decision‑making.</p>
+        </article>
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-sky-100/80 dark:bg-sky-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-sky-600 dark:text-sky-300"><path d="M4.5 6.75A2.25 2.25 0 016.75 4.5h10.5A2.25 2.25 0 0119.5 6.75v10.5A2.25 2.25 0 0117.25 19.5H6.75A2.25 2.25 0 014.5 17.25V6.75z"/></svg></div>
+          <h3 class="font-semibold">Quick Key Points</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">Review essential takeaways in seconds.</p>
+        </article>
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-violet-100/80 dark:bg-violet-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-violet-600 dark:text-violet-300"><path d="M2.25 12a9.75 9.75 0 1119.5 0 9.75 9.75 0 01-19.5 0zm8.25-3.75a.75.75 0 011.5 0V12a.75.75 0 01-.22.53l-2.25 2.25a.75.75 0 11-1.06-1.06l2.03-2.03V8.25z"/></svg></div>
+          <h3 class="font-semibold">Step‑by‑Step Guides</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">Follow simple steps to apply skills.</p>
+        </article>
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-rose-100/80 dark:bg-rose-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-rose-600 dark:text-rose-300"><path d="M8.25 4.5a3.75 3.75 0 107.5 0 3.75 3.75 0 00-7.5 0zM4.5 20.25A7.5 7.5 0 0112 12.75a7.5 7.5 0 017.5 7.5v.75H4.5v-.75z"/></svg></div>
+          <h3 class="font-semibold">Toolkits for Real Life</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">Handle stress, conflicts, and habits.</p>
+        </article>
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-amber-100/80 dark:bg-amber-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-amber-600 dark:text-amber-300"><path d="M12 3.75a8.25 8.25 0 100 16.5 8.25 8.25 0 000-16.5zm.75 4.5a.75.75 0 10-1.5 0v3.75a.75.75 0 00.22.53l2.25 2.25a.75.75 0 101.06-1.06l-2.03-2.03V8.25z"/></svg></div>
+          <h3 class="font-semibold">Progress Tracking</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">See lessons completed and streaks.</p>
+        </article>
+        <article class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <div class="mb-3 inline-flex w-10 h-10 items-center justify-center rounded-xl bg-teal-100/80 dark:bg-teal-900/30"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-5 h-5 text-teal-600 dark:text-teal-300"><path d="M12 1.5A10.5 10.5 0 1012 22.5 10.5 10.5 0 0012 1.5zm0 6.75a3.75 3.75 0 110 7.5 3.75 3.75 0 010-7.5z"/></svg></div>
+          <h3 class="font-semibold">Privacy‑First</h3>
+          <p class="mt-1 text-gray-600 dark:text-neutral-300">Your notes and progress are protected.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="bg-gray-100 dark:bg-neutral-900/40 py-16">
+      <div class="container max-w-3xl">
+        <h2 class="text-2xl sm:text-3xl font-bold text-center">Frequently Asked Questions</h2>
+        <div class="mt-8 space-y-3">
+          <details class="group rounded-xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-5 shadow-soft open:shadow-md">
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">What is icando Psychology?<span class="transition group-open:rotate-180">⌄</span></summary>
+            <p class="mt-2 text-gray-600 dark:text-neutral-300">icando Psychology helps you learn and apply psychology with short lessons, quick key points, and step‑by‑step toolkits for everyday situations.</p>
+          </details>
+          <details class="group rounded-xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-5 shadow-soft">
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Is icando Psychology free?<span class="transition group-open:rotate-180">⌄</span></summary>
+            <p class="mt-2 text-gray-600 dark:text-neutral-300">Start free; upgrade for more lessons, advanced toolkits, and review features.</p>
+          </details>
+          <details class="group rounded-xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-5 shadow-soft">
+            <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Is this medical advice?<span class="transition group-open:rotate-180">⌄</span></summary>
+            <p class="mt-2 text-gray-600 dark:text-neutral-300">No. The app provides educational content for wellness and personal development. It is not a medical device and does not replace professional diagnosis, treatment, or therapy.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy (Full) -->
+    <section id="privacy" class="container max-w-3xl py-16">
+      <div class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+        <div class="flex items-center justify-between gap-4">
+          <h2 class="text-2xl sm:text-3xl font-bold">Privacy Policy</h2>
+          <span class="text-sm text-gray-500 dark:text-neutral-400">Effective date: <time datetime="2025-08-10">10 Aug 2025</time></span>
+        </div>
+        <p class="mt-3 text-gray-600 dark:text-neutral-300">We respect your privacy. This policy explains what we collect, why we collect it, and the choices you have. This summary is for clarity and is not legal advice.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">1. Who we are</h3>
+        <p class="text-gray-600 dark:text-neutral-300">“icando Psychology” — a practical psychology learning app. Contact: <a class="underline" href="mailto:privacy@icando.app">privacy@icando.app</a>.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">2. Data we collect</h3>
+        <ul class="mt-2 list-disc pl-5 text-gray-600 dark:text-neutral-300 space-y-1">
+          <li><span class="font-medium">Account Data</span>: email address (if you create an account) and hashed identifiers.</li>
+          <li><span class="font-medium">Learning Data</span>: lesson progress, keypoint saves, toolkit usage, preferences (e.g., reminders).</li>
+          <li><span class="font-medium">Notes You Add</span>: optional reflections or checklists you choose to save.</li>
+          <li><span class="font-medium">Device & Usage</span>: app version, iOS version, device model, crash logs, and basic analytics (screens viewed, feature usage).</li>
+          <li><span class="font-medium">Payments</span>: handled by Apple. We receive purchase status (e.g., active subscription) but not full card details.</li>
+          <li><span class="font-medium">Cookies/Local Storage</span>: used to remember preferences on the website; minimal and not for advertising.</li>
+        </ul>
+
+        <h3 class="mt-6 font-semibold text-lg">3. How we use data</h3>
+        <ul class="mt-2 list-disc pl-5 text-gray-600 dark:text-neutral-300 space-y-1">
+          <li>Provide and improve app features (courses, key points, toolkits).</li>
+          <li>Operate, troubleshoot, and secure our services.</li>
+          <li>Personalize recommendations and track learning progress.</li>
+          <li>Communicate about updates, tips, and support (you can opt out of non‑essential emails).</li>
+          <li>Comply with legal obligations and prevent abuse.</li>
+        </ul>
+
+        <h3 class="mt-6 font-semibold text-lg">4. Processing & retention</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We process Learning Data to deliver features like progress tracking and saved key points. We retain data for a limited period to provide these features, then delete or de‑identify it. You can request deletion sooner (see Your Choices).</p>
+
+        <h3 class="mt-6 font-semibold text-lg">5. Legal bases (EEA/UK)</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We process data on the basis of: (a) contract (to provide the app), (b) legitimate interests (to improve and secure services), and (c) consent where required (e.g., optional communications).</p>
+
+        <h3 class="mt-6 font-semibold text-lg">6. Sharing</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We do not sell your data. We share only with service providers who help us run the app (e.g., analytics, crash reporting, cloud hosting) under strict confidentiality and security commitments. Purchases are processed by Apple.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">7. Data retention</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We keep data only as long as needed for the purposes above, after which we delete or de‑identify it. Retention periods vary by data type and legal requirements.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">8. Your choices & rights</h3>
+        <ul class="mt-2 list-disc pl-5 text-gray-600 dark:text-neutral-300 space-y-1">
+          <li>Access, correct, or delete your data.</li>
+          <li>Export a copy of your data.</li>
+          <li>Opt out of non‑essential emails.</li>
+          <li>Object to or restrict certain processing.</li>
+          <li>Withdraw consent where applicable.</li>
+        </ul>
+        <p class="mt-2 text-gray-600 dark:text-neutral-300">To exercise rights, email <a class="underline" href="mailto:privacy@icando.app">privacy@icando.app</a>. We may ask to verify your identity.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">9. Security</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We use industry‑standard safeguards (encryption in transit, access controls, monitoring). No method is 100% secure; please avoid storing highly sensitive personal details in free‑text notes.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">10. International transfers</h3>
+        <p class="text-gray-600 dark:text-neutral-300">Your data may be processed in countries other than your own. When we transfer data internationally, we use appropriate safeguards (e.g., standard contractual clauses).</p>
+
+        <h3 class="mt-6 font-semibold text-lg">11. Children</h3>
+        <p class="text-gray-600 dark:text-neutral-300">icando Psychology is not intended for children under 13 (or the minimum age in your region). We do not knowingly collect data from children under that age.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">12. Third‑party links</h3>
+        <p class="text-gray-600 dark:text-neutral-300">Our website or app may link to third‑party sites. Their privacy practices are their own.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">13. Changes to this policy</h3>
+        <p class="text-gray-600 dark:text-neutral-300">We may update this policy from time to time. We will change the “Effective date” above and, when appropriate, notify you in‑app or by email.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">14. Wellness disclaimer</h3>
+        <p class="text-gray-600 dark:text-neutral-300">Content is for educational purposes only and is not a substitute for professional advice, diagnosis, or treatment. If you are experiencing a crisis, contact local emergency services or a licensed professional.</p>
+
+        <h3 class="mt-6 font-semibold text-lg">15. Contact</h3>
+        <p class="text-gray-600 dark:text-neutral-300">Questions or requests: <a class="underline" href="mailto:privacy@icando.app">privacy@icando.app</a> or <a class="underline" href="mailto:support@icando.app">support@icando.app</a>.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-gray-100 dark:bg-neutral-900/40 py-16">
+      <div class="container max-w-3xl">
+        <div class="rounded-2xl bg-white dark:bg-neutral-900 border border-black/5 dark:border-white/10 p-6 shadow-soft">
+          <h2 class="text-2xl sm:text-3xl font-bold">Contact Support</h2>
+          <p class="mt-2 text-gray-600 dark:text-neutral-300">Email us with your device model, iOS version, app version, and a description of the issue.</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="mailto:support@icando.app?subject=Support%20Request%20-%20icando%20Psychology" class="inline-flex items-center rounded-full bg-brand px-5 py-3 text-sm font-bold text-brand-fg shadow-soft hover:opacity-95">Email support</a>
+            <a href="https://reportaproblem.apple.com/" target="_blank" rel="noopener" class="inline-flex items-center rounded-full border border-black/10 dark:border-white/10 px-5 py-3 text-sm font-semibold hover:bg-black/5 dark:hover:bg-white/10">Apple refunds & purchases</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-black/5 dark:border-white/10">
+    <div class="container max-w-6xl py-8 text-sm text-gray-600 dark:text-neutral-400 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© <span id="year"></span> icando. All rights reserved.</p>
+      <p><a href="#privacy" class="underline">Privacy</a> · <a href="#contact" class="underline">Contact</a></p>
+    </div>
+  </footer>
+
+  <script>
+    // Theme toggle with localStorage
+    (function(){
+      const toggle = document.getElementById('themeToggle');
+      const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const stored = localStorage.getItem('theme');
+      if (stored === 'dark' || (!stored && prefersDark)) document.documentElement.classList.add('dark');
+      toggle?.addEventListener('click', () => {
+        document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', document.documentElement.classList.contains('dark') ? 'dark' : 'light');
+      });
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
+</html>
